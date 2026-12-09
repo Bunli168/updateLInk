@@ -1,12 +1,12 @@
 {
-  "version": "2.6.6",
+  "version": "2.6.7",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.6.zip",
-  "sha256": "5b3ffe72aefc7fc992ecbf3354c17227541a3f75da2892c691ffe1d706153bf5",
-  "release_notes": "កែលម្អសំឡេងអ្នកនិទានភាពយន្តខ្មែរ ដោយប្តូរ profile និង master anchor ថ្មី; ជួសជុល VoxCPM voice preview ឱ្យជ្រើស preset ត្រឹមត្រូវ; កែ pitch/formant shifting និង refresh anchor reference cache ពេល master ប្រែប្រួល។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.7.zip",
+  "sha256": "abdd214b39b60ec0960d5182b481eb7d286c05385305684f0fc3e310e928cfeb",
+  "release_notes": "ជួសជុល Offline 100% script generation: បើ Local GPU មិនអាចជួសជុលជួរមានអក្សរបរទេសមួយចំនួនបាន កម្មវិធីនៅតែរក្សា Script ទាំងមូល ហើយសម្គាល់ជួរទាំងនោះឱ្យពិនិត្យ/កែដោយដៃ ជំនួសឱ្យបញ្ឈប់ job ទាំងមូល។",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-09T17:23:48Z",
-  "signature": "kmf4EcOMOd08CLGaR_YCYJFDVGHVKttbjtWv0EvUE_XAwbqOVEqs4HNQ7d3tY17jBqhNRGR00XljgoHfKah6BA"
+  "published_at": "2026-12-09T18:03:02Z",
+  "signature": "Ajvipp2dcP09_qmhEepUJATzR1HMjGC8VY_3cx8qJhiTbCw4zGhRaIJl0Ct2zTZ8v9lojVTL-F7BZdu92aQ7AA"
 }
