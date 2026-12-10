@@ -1,12 +1,12 @@
 {
-  "version": "2.6.17",
+  "version": "2.6.18",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.17.zip",
-  "sha256": "59c2b458403b9e98db10063ce5134181743a47d13c81329cac66364d679c6599",
-  "release_notes": "ជួសជុល Finder folder picker សម្រាប់ macOS អោយបើកពិត និងយក POSIX path សម្រាប់ Download។",
-  "announcement": "Update 2.6.17 — ជួសជុល Folder picker នៅ macOS។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.18.zip",
+  "sha256": "18f4a94957f680def7140fa2f8a0a376809520f4f512350dd397ad4438384f09",
+  "release_notes": "Fix Download folder button to respond reliably via a document-level fallback and native/backend folder picker.",
+  "announcement": "Update 2.6.18 — Fix the Download folder location button.",
   "revoked_machines": [],
-  "published_at": "2026-12-10T08:56:49Z",
-  "signature": "ra4dvfYQHp-v_jfG6EG84mMGNt1EmJJx_FGaquMcF3Xi_jCMFnI2oa25QmYABaLKCEoKIKTD9ny_FoBswcAYDQ"
+  "published_at": "2026-12-10T09:05:59Z",
+  "signature": "DKH9c0YFdG-d2vigmcxRRFXJKapWwDBkpEFVHqtTb9fhYnBE-hOAGz767IqNw59_7bLU21L_Bh2hbT9Qv4z9CA"
 }
