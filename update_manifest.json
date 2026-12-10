@@ -1,12 +1,12 @@
 {
-  "version": "2.6.15",
+  "version": "2.6.16",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.15.zip",
-  "sha256": "0c40006f15cbeac70a9702c7b4e9129078b267dc7914e57a003834c1a892db51",
-  "release_notes": "បន្ថែមជ្រើសទីតាំង Download ណាក៏បាន និង modal លុប/រក្សាទុកវីដេអូពេលបិទកម្មវិធី។",
-  "announcement": "Update 2.6.15 — Download folder ចេញពីកម្មវិធី និង modal សរសេរនឹង Save/Delete ពេលបិទ។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.16.zip",
+  "sha256": "bcb43a6d4366f95e194d62db32f0aa86d4e218027f8d14ce0d673e5104b5c8f8",
+  "release_notes": "ជួសជុលប៊ូតុងជ្រើស Folder Download ក្នុង macOS ឲ្យបើក native Finder panel និងស្គាល់ទីតាំងផ្ទាល់។",
+  "announcement": "Update 2.6.16 — ជួសជុលប៊ូតុងជ្រើស Folder Download លើ macOS។",
   "revoked_machines": [],
-  "published_at": "2026-12-10T08:47:55Z",
-  "signature": "sASZGsYtyC4mrkCC6TFfPOFUfoby_7dRh-x09s5w4axF4G0yynGtlXuEz5rL04fnnSzktDaPN63WkX4T_BPqAA"
+  "published_at": "2026-12-10T08:54:42Z",
+  "signature": "Uofq_3OZzAq-CspmclbjvYial1p_b_4h5jonfcHUvRCWB0CySwmiFjORekH8oSobZd-YUifeGOHwqn6LUsRtCw"
 }
