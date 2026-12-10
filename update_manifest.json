@@ -1,12 +1,12 @@
 {
-  "version": "2.6.18",
+  "version": "2.6.19",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.18.zip",
-  "sha256": "18f4a94957f680def7140fa2f8a0a376809520f4f512350dd397ad4438384f09",
-  "release_notes": "Fix Download folder button to respond reliably via a document-level fallback and native/backend folder picker.",
-  "announcement": "Update 2.6.18 — Fix the Download folder location button.",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.19.zip",
+  "sha256": "a07a950ac4e42290feab6ac772ac333408d29a8d215a147267323d5598a2c9cc",
+  "release_notes": "បន្ថែម Slider & ខ្សែសារ៉េសំឡេងលើ Track A1 សំឡេងដើម និងបើកប៊ូតុង សារ៉េសម្លេង (Sound Editor Pro 48kHz) សម្រាប់សំឡេងដើមវីដេអូ",
+  "announcement": "Update 2.6.19 — សារ៉េសម្លេង A1 សំឡេងដើមវីដេអូ (Slider + Sound Editor Pro 48kHz)",
   "revoked_machines": [],
-  "published_at": "2026-12-10T09:05:59Z",
-  "signature": "DKH9c0YFdG-d2vigmcxRRFXJKapWwDBkpEFVHqtTb9fhYnBE-hOAGz767IqNw59_7bLU21L_Bh2hbT9Qv4z9CA"
+  "published_at": "2026-12-10T12:28:45Z",
+  "signature": "rtxA1ssRFts60uJcVAXzbk3cLd8OUrZ7Mt2v9iI2TZouQlsXWo0ZozuRhuk3Dg5hb4kwcUUIYpYe5T8rtK6FDw"
 }
