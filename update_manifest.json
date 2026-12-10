@@ -1,12 +1,12 @@
 {
-  "version": "2.6.16",
+  "version": "2.6.17",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.16.zip",
-  "sha256": "bcb43a6d4366f95e194d62db32f0aa86d4e218027f8d14ce0d673e5104b5c8f8",
-  "release_notes": "ជួសជុលប៊ូតុងជ្រើស Folder Download ក្នុង macOS ឲ្យបើក native Finder panel និងស្គាល់ទីតាំងផ្ទាល់។",
-  "announcement": "Update 2.6.16 — ជួសជុលប៊ូតុងជ្រើស Folder Download លើ macOS។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.17.zip",
+  "sha256": "59c2b458403b9e98db10063ce5134181743a47d13c81329cac66364d679c6599",
+  "release_notes": "ជួសជុល Finder folder picker សម្រាប់ macOS អោយបើកពិត និងយក POSIX path សម្រាប់ Download។",
+  "announcement": "Update 2.6.17 — ជួសជុល Folder picker នៅ macOS។",
   "revoked_machines": [],
-  "published_at": "2026-12-10T08:54:42Z",
-  "signature": "Uofq_3OZzAq-CspmclbjvYial1p_b_4h5jonfcHUvRCWB0CySwmiFjORekH8oSobZd-YUifeGOHwqn6LUsRtCw"
+  "published_at": "2026-12-10T08:56:49Z",
+  "signature": "ra4dvfYQHp-v_jfG6EG84mMGNt1EmJJx_FGaquMcF3Xi_jCMFnI2oa25QmYABaLKCEoKIKTD9ny_FoBswcAYDQ"
 }
