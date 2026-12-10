@@ -1,20 +1,21 @@
 # AI Somleng Pro — កម្មវិធីស្ទូឌីយោសំឡេង AI ខ្មែរ
 
-**កំណែ 2.6.10 · 10 ធ្នូ 2026**
+**កំណែ 2.6.11 · 10 ធ្នូ 2026**
 
 ## ទាញយក
 
 | ប្រព័ន្ធ | តម្រូវការ | កញ្ចប់ |
 |---|---|---|
-| macOS | Apple Silicon M1–M4, macOS 13+, RAM 16 GB ឡើងទៅ | [AI Somleng Pro for Mac](https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Mac-v2.6.10.zip) |
-| Windows | Windows 10/11 64-bit, RAM 8 GB ឡើងទៅ | [AI Somleng Pro for Windows](https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Windows-v2.6.10.zip) |
+| macOS | Apple Silicon M1–M4, macOS 13+, RAM 16 GB ឡើងទៅ | [AI Somleng Pro for Mac](https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Mac-v2.6.11.zip) |
+| Windows | Windows 10/11 64-bit, RAM 8 GB ឡើងទៅ | [AI Somleng Pro for Windows](https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Windows-v2.6.11.zip) |
 
-អ្នកប្រើដែលមានកម្មវិធីរួចហើយ អាចអាប់ដេតពីក្នុងកម្មវិធី ឬទាញ [កញ្ចប់អាប់ដេត v2.6.10](https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.10.zip)។
+អ្នកប្រើដែលមានកម្មវិធីរួចហើយ អាចអាប់ដេតពីក្នុងកម្មវិធី ឬទាញ [កញ្ចប់អាប់ដេត v2.6.11](https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.11.zip)។
 
 ## ដំឡើង
 
 - **Mac:** ពន្លា ZIP, រក្សា folder នៅទីតាំងអចិន្ត្រៃយ៍ រួចបើក `install.command`។ ដំឡើងដំបូងត្រូវការ Internet; ទំហំទំនេរ 25 GB ឡើងទៅត្រូវបានណែនាំសម្រាប់ម៉ូដែល AI។
 - **Windows:** ពន្លា ZIP ដោយ `Extract All...` រួចបើក `install_windows.bat`។ Internet ត្រូវការសម្រាប់ការដំឡើងដំបូង។
+- សម្រាប់ Offline Script លើ Windows៖ ដំឡើង Faster-Whisper ពី `API Keys & Hardware → Offline AI Add-ons`, ដំឡើង [Ollama](https://ollama.com/download/windows), រួចរត់ `ollama pull gemma3:4b`; ជម្រើស Offline នឹងបើកពេលទាំងពីររួចរាល់។
 - បើ GPU មាន VRAM ទំនេរតិចជាងប្រហែល 8 GB, VoxCPM2 នឹងប្ដូរទៅ CPU ដោយស្វ័យប្រវត្តិ (យឺតជាង; worker រង់ចាំបានដល់ 15 នាទី; RAM 16 GB ឬច្រើនជាងនេះណែនាំ)។
 - កញ្ចប់ដំឡើងមិនទាន់មាន Developer ID/Apple notarization ឬ Windows code-signing ទេ ដូច្នេះ Gatekeeper ឬ SmartScreen អាចបង្ហាញការព្រមាន។
 
@@ -24,6 +25,6 @@
 
 ## SHA-256
 
-- Mac: `c1030a3af97ec202194090044d4405bb5e9b53745ed62f620e7f533e90842f52`
-- Windows: `6e959dae4331b578f0699567ecdaad758fa8ef5488afd0332f93bdf280b0f687`
-- Update: `0819e1763933f654a8799fd3e1b74582761b24ed041bb08604c6ddc1de3abb2f`
+- Mac: `d7adb1e5e24988fe4b1a6effddf6e0758d167749eeaf6116aca51bb2fec8377d`
+- Windows: `709255db7db829a25e97999e758594c6c50a18aff2667ad0f56ccce24e3f24a8`
+- Update: `fed71a46b380817c337880f084ad49005256cad370190eb3aa4635d707256e0f`

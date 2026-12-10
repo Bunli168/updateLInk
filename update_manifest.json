@@ -1,12 +1,12 @@
 {
-  "version": "2.6.10",
+  "version": "2.6.11",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.10.zip",
-  "sha256": "0819e1763933f654a8799fd3e1b74582761b24ed041bb08604c6ddc1de3abb2f",
-  "release_notes": "ពង្រីកពេលរង់ចាំ VoxCPM2 worker ទៅ 15 នាទី សម្រាប់ការផ្ទុកម៉ូដែល និងបង្កើតសំឡេងលើ CPU fallback នៅម៉ាស៊ីនមាន VRAM តិច។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.11.zip",
+  "sha256": "fed71a46b380817c337880f084ad49005256cad370190eb3aa4635d707256e0f",
+  "release_notes": "បង្ហាញជម្រើស Offline 100% ក្នុងផ្ទាំងបង្កើត Script លើ Windows។ ដំឡើង Faster-Whisper និង Ollama (ឧ. gemma3:4b) ដើម្បីបើកប្រើ; UI បង្ហាញជំហានដំឡើងបើនៅខ្វះ dependency។",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-10T07:20:41Z",
-  "signature": "J97SPG6pKlLZKYgVGJqWeYzQVtvWl_rISAU37DUgf9NUNyr6aPbfok_thSEdfanFXBd4vkKApE7A1B_z75yGAg"
+  "published_at": "2026-12-10T07:42:31Z",
+  "signature": "rABgbQPyrfdlUzHf9T-3KMnpu3xp5YwxB4Hm-sy9Lvmkd2-9O04eeNmX2IEBsUxuB9q1wOZt2H-Ebpwznuo6Bw"
 }
