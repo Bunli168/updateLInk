@@ -1,12 +1,12 @@
 {
-  "version": "2.6.8",
+  "version": "2.6.9",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.8.zip",
-  "sha256": "d0eded6439e06953d70f186cbdfa5682f44d3af84476ccf69a66fbe3175016f1",
-  "release_notes": "ជួសជុលជួរសំឡេងអ្នកនិទាន Edge Khmer ឲ្យស្ថិតក្នុងជួរធម្មជាតិ និងឆ្លងការត្រួតពិនិត្យគុណភាពសំឡេង។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.9.zip",
+  "sha256": "27b3f02c9cbe9cecd719a737b8e3ca4d62c37881272141c8f3f7d543459bc453",
+  "release_notes": "បន្ថែម auto fallback ទៅ CPU សម្រាប់ VoxCPM2 ពេល GPU មិនមាន VRAM ប្រហែល 8GB ទំនេរ; ប្រសិនបើ CUDA នៅតែអស់ memory កម្មវិធីសាកបង្កើតសំឡេងម្ដងទៀតលើ CPU។",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-10T05:44:31Z",
-  "signature": "lE1-Kq7BY5jfEP6S748x2wgAz20yyPuI6oy3ezU0Bm9N-KTwtp1f0eaW3Bn6c7bo2bgvq9U-tsVgxSEefF9jAw"
+  "published_at": "2026-12-10T07:03:31Z",
+  "signature": "AAlzRJhAgpmtCPHugE1dzy6KN8ph4QWikSyzHl0OmYxyopDvDjltvUrAKDFHsIbXvldv8vUrikWmLffXPFVRCA"
 }
