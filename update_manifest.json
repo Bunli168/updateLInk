@@ -1,12 +1,12 @@
 {
-  "version": "2.6.7",
+  "version": "2.6.8",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.7.zip",
-  "sha256": "abdd214b39b60ec0960d5182b481eb7d286c05385305684f0fc3e310e928cfeb",
-  "release_notes": "ជួសជុល Offline 100% script generation: បើ Local GPU មិនអាចជួសជុលជួរមានអក្សរបរទេសមួយចំនួនបាន កម្មវិធីនៅតែរក្សា Script ទាំងមូល ហើយសម្គាល់ជួរទាំងនោះឱ្យពិនិត្យ/កែដោយដៃ ជំនួសឱ្យបញ្ឈប់ job ទាំងមូល។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.8.zip",
+  "sha256": "d0eded6439e06953d70f186cbdfa5682f44d3af84476ccf69a66fbe3175016f1",
+  "release_notes": "ជួសជុលជួរសំឡេងអ្នកនិទាន Edge Khmer ឲ្យស្ថិតក្នុងជួរធម្មជាតិ និងឆ្លងការត្រួតពិនិត្យគុណភាពសំឡេង។",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-09T18:03:02Z",
-  "signature": "Ajvipp2dcP09_qmhEepUJATzR1HMjGC8VY_3cx8qJhiTbCw4zGhRaIJl0Ct2zTZ8v9lojVTL-F7BZdu92aQ7AA"
+  "published_at": "2026-12-10T05:44:31Z",
+  "signature": "lE1-Kq7BY5jfEP6S748x2wgAz20yyPuI6oy3ezU0Bm9N-KTwtp1f0eaW3Bn6c7bo2bgvq9U-tsVgxSEefF9jAw"
 }
