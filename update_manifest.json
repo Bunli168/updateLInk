@@ -1,12 +1,12 @@
 {
-  "version": "2.6.14",
+  "version": "2.6.15",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.14.zip",
-  "sha256": "1042ae5d476a1bd80841e2dc2505d6c3db0e7c17e4d78db8385334d2c6319717",
-  "release_notes": "ជួសជុល OTA cache ឲ្យ app ឃើញ update ថ្មីជាបន្ទាន់ និង Ollama + Gemma 3 4B add-on.",
-  "announcement": "Update 2.6.14 — OTA refresh fix និង Ollama + Gemma 3 4B add-on។",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.15.zip",
+  "sha256": "0c40006f15cbeac70a9702c7b4e9129078b267dc7914e57a003834c1a892db51",
+  "release_notes": "បន្ថែមជ្រើសទីតាំង Download ណាក៏បាន និង modal លុប/រក្សាទុកវីដេអូពេលបិទកម្មវិធី។",
+  "announcement": "Update 2.6.15 — Download folder ចេញពីកម្មវិធី និង modal សរសេរនឹង Save/Delete ពេលបិទ។",
   "revoked_machines": [],
-  "published_at": "2026-12-10T08:41:18Z",
-  "signature": "EsuVUcKbW76Y-TgHmpTI1Zjvg2BNGiif6QwKPya3i_t9Sq1YbCgXnJT4Wf07hCXtA2oOruLo3d9KmR9Yd-odCg"
+  "published_at": "2026-12-10T08:47:55Z",
+  "signature": "sASZGsYtyC4mrkCC6TFfPOFUfoby_7dRh-x09s5w4axF4G0yynGtlXuEz5rL04fnnSzktDaPN63WkX4T_BPqAA"
 }
