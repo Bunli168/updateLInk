@@ -1,12 +1,12 @@
 {
-  "version": "2.6.12",
+  "version": "2.6.13",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.12.zip",
-  "sha256": "1da95116f3090bc7b3bbca8cb7bd053fc1451dc29afcc325c14db430ab9d5527",
-  "release_notes": "បន្ថែម Ollama + Gemma 3 4B Add-on សម្រាប់ Windows ដំឡើង និងទាញម៉ូដែលតាម app។",
-  "announcement": "មាន Update 2.6.12 — Ollama + Gemma 3 4B Add-on រួចហើយ សម្រាប់ 100% Offline Windows!",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.13.zip",
+  "sha256": "8dc2496fc934212d8a664205340818554054587542fe0ad2ee91a6ff09882760",
+  "release_notes": "ជួសជុល Add-on Ollama + Gemma 3 4B សម្រាប់ Windows ឲ្យអាចចាប់ផ្ដើមដំឡើងបាន។",
+  "announcement": "Update 2.6.13 — ជួសជុលការដំឡើង Ollama + Gemma 3 4B ក្នុង app។",
   "revoked_machines": [],
-  "published_at": "2026-12-10T08:30:32Z",
-  "signature": "hMq4xBj4Db5w6MHo-6cNga6XRDYOXtDjyq6GCahkwY98UCqhNCk8yUjCziCYyLpUE143Iz7zF_rlFIbP8xptAA"
+  "published_at": "2026-12-10T08:37:54Z",
+  "signature": "pvD96dRFmO18ODhE6RphCIwHdrPSoDfxxBlbV-CCobajm3zTsKH7FlHUK5zTcK-Yq588_gF9odVU7mzVVcAxCg"
 }
