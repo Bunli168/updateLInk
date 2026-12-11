@@ -1,12 +1,12 @@
 {
-  "version": "2.6.20",
+  "version": "2.6.21",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.20.zip",
-  "sha256": "2c95029c07c113a877fe9efdee3c8c774c38cd44fdca9fcc803b51ec92a45a57",
-  "release_notes": "កែលម្អ Sound Editor Pro សម្រាប់ A1 សំឡេងដើម, Sync ពេលប្តូរ Monitor Mode, សម្រួលទំហំ Slider A1 លើ Laptop តូច និងបំបែកម៉ូឌុល Frontend + រឹតបន្តឹងសុវត្ថិភាព reveal-file",
-  "announcement": "Update 2.6.20 — កែលម្អស្ថិរភាព A1 Sound Editor Pro & UI លើ Laptop",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.21.zip",
+  "sha256": "125136c795d57127f70d46400144c8abcda8b309ef98b26f1b70fa6c087f406d",
+  "release_notes": "កែលម្អប្រព័ន្ធ License (សម្រាប់តេស្តផុតកំណត់) និងកំណែថ្មី 2.6.21",
+  "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-10T15:52:11Z",
-  "signature": "8OwEJFps70EHycVM26khiq7u5QKK2TD43pV5BHf-KVqhNVaHXS65qNhC_K2wsiGFlWOYXZgr_2Lfvgv5nqgKBA"
+  "published_at": "2026-12-11T03:22:40Z",
+  "signature": "BvtMq2hgG60d3uSV2yjBXuM9ibYCZnxYajvSd8dSFh3JmM_hgJ_QuhH55kyrPZwvEm2Cfwl-zPrxIqw3gr2yBg"
 }
