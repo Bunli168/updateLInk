@@ -1,12 +1,12 @@
 {
-  "version": "2.6.21",
+  "version": "2.6.22",
   "min_version": "",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.21.zip",
-  "sha256": "125136c795d57127f70d46400144c8abcda8b309ef98b26f1b70fa6c087f406d",
-  "release_notes": "កែលម្អប្រព័ន្ធ License (សម្រាប់តេស្តផុតកំណត់) និងកំណែថ្មី 2.6.21",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.22.zip",
+  "sha256": "0badc2df5abf901a9a218e12484a549b69b1b443a31c8463f13dc710216e95ab",
+  "release_notes": "លឿនជាងមុន (គ្មានបាត់គុណភាព) • ជួសជុលវីដេអូចាក់មិនបាន • នាំចូល Folder ខាងក្រៅជា Episodes បាន",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-11T03:22:40Z",
-  "signature": "BvtMq2hgG60d3uSV2yjBXuM9ibYCZnxYajvSd8dSFh3JmM_hgJ_QuhH55kyrPZwvEm2Cfwl-zPrxIqw3gr2yBg"
+  "published_at": "2026-12-12T05:51:26Z",
+  "signature": "EIH9ngF41VDYpOo0yJWsTKqe2YF8mOckpAk6eNrMXwt5gWvron524LVuEoLznjb4LV-aIoEzIbqhFWLEeRcJBQ"
 }
