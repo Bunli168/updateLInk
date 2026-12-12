@@ -1,12 +1,12 @@
 {
-  "version": "2.6.25",
+  "version": "2.6.26",
   "min_version": "",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.25.zip",
-  "sha256": "538ff659da982ff7c916e09bc9d1ebc7aaed5e34c51bde267c4c3a06a99a1333",
-  "release_notes": "បង្កើនភាពត្រឹមត្រូវការចាប់តួច្រើន (ឃ្លាខ្លី/BGM/Q&A) និងបង្កើនល្បឿន VoxCPM2 48kHz Batch Pipelining (v2.6.25)",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.26.zip",
+  "sha256": "8b8f94180654f88cb9b79b5a2a08a2340f75f4b9c3fa7a2903e96f9247e84ba0",
+  "release_notes": "AI Somleng Pro v2.6.26 — Pro Dubbing Quality Overhaul: ការពារកុំឲ្យបែកតួច្រើនខុសការពិត & សម្អាតឈ្មោះតួស្ទួន, បន្ថែមសំឡេងមនុស្សចាស់ច្រើនតួ, សំឡេងក្មេងច្បាស់ធម្មជាតិ, សំឡេងកងទ័ព/មហាជនស្រែកព្រមគ្នា (Crowd/Army Ensemble), រក្សាអត្តសញ្ញាណសំឡេងតួ 100% គ្រប់អារម្មណ៍, និយាយចំមាត់មិនជាន់គ្នា និងទប់ស្កាត់ការបកប្រែភ្លេងសុទ្ធ (Pure BGM Filter)",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-12T17:04:52Z",
-  "signature": "-XhFm4-W9m5ie3DCpZIX90IAk_dsdPJETjr8xJzfltIt0GWJgS-b68j4cEGkXwD6VWcrX-Jvifc7xlKa5VT5Ag"
+  "published_at": "2026-12-12T17:41:58Z",
+  "signature": "xdZhOSM5Sf5Aqr-oFTREN6II6THRLrfByI8bmM-6te6vqXTD63y9C1HPnlgIxP7sPalCnN5HlYqQdOnWsinzCA"
 }
