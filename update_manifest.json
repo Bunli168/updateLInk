@@ -1,12 +1,12 @@
 {
-  "version": "2.6.23",
+  "version": "2.6.24",
   "min_version": "",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.23.zip",
-  "sha256": "e0b433f39560692b34a8f410c759b32a820a3042f39bea9f4340ec4462040aed",
-  "release_notes": "ជួសជុល Script ចាប់ការនិយាយ ២ដង (កាត់ឃ្លាជាន់គ្នា & បញ្ចូលឃ្លាស្ទួនស្វ័យប្រវត្តិ)",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.24.zip",
+  "sha256": "3db64962ba1141f10ef383a086dc6b11ff875d11490f92db5027705bf5cd9640",
+  "release_notes": "ពង្រឹងប្រព័ន្ធសុវត្ថិភាព License កម្រិតខ្ពស់ និងចាក់សោរភ្លាមៗពេលផុតកំណត់ (សល់ 0 ថ្ងៃ)",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-12T14:38:43Z",
-  "signature": "rl61kD8T9Hp-lxDjrK-gWF1IuOAHc20YFKRhTpOV4-7S_gN4MU_0_6toS19PCnrdrZoUdrPXf8amwlkAkiEdCg"
+  "published_at": "2026-12-12T15:09:50Z",
+  "signature": "596rsCTcvqTpstgzKEni1tABq7rw2B9xvTX_0L7shJCOAjiZA6wPiAKYtr7gYdtBUYQRLP_O1HpgYbl8dQhqDQ"
 }
