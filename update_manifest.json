@@ -1,12 +1,12 @@
 {
-  "version": "2.6.24",
+  "version": "2.6.25",
   "min_version": "",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.24.zip",
-  "sha256": "3db64962ba1141f10ef383a086dc6b11ff875d11490f92db5027705bf5cd9640",
-  "release_notes": "ពង្រឹងប្រព័ន្ធសុវត្ថិភាព License កម្រិតខ្ពស់ និងចាក់សោរភ្លាមៗពេលផុតកំណត់ (សល់ 0 ថ្ងៃ)",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.25.zip",
+  "sha256": "538ff659da982ff7c916e09bc9d1ebc7aaed5e34c51bde267c4c3a06a99a1333",
+  "release_notes": "បង្កើនភាពត្រឹមត្រូវការចាប់តួច្រើន (ឃ្លាខ្លី/BGM/Q&A) និងបង្កើនល្បឿន VoxCPM2 48kHz Batch Pipelining (v2.6.25)",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-12T15:09:50Z",
-  "signature": "596rsCTcvqTpstgzKEni1tABq7rw2B9xvTX_0L7shJCOAjiZA6wPiAKYtr7gYdtBUYQRLP_O1HpgYbl8dQhqDQ"
+  "published_at": "2026-12-12T17:04:52Z",
+  "signature": "-XhFm4-W9m5ie3DCpZIX90IAk_dsdPJETjr8xJzfltIt0GWJgS-b68j4cEGkXwD6VWcrX-Jvifc7xlKa5VT5Ag"
 }
