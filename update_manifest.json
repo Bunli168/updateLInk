@@ -1,12 +1,12 @@
 {
-  "version": "2.6.26",
+  "version": "2.6.27",
   "min_version": "",
   "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.26.zip",
-  "sha256": "8b8f94180654f88cb9b79b5a2a08a2340f75f4b9c3fa7a2903e96f9247e84ba0",
-  "release_notes": "AI Somleng Pro v2.6.26 — Pro Dubbing Quality Overhaul: ការពារកុំឲ្យបែកតួច្រើនខុសការពិត & សម្អាតឈ្មោះតួស្ទួន, បន្ថែមសំឡេងមនុស្សចាស់ច្រើនតួ, សំឡេងក្មេងច្បាស់ធម្មជាតិ, សំឡេងកងទ័ព/មហាជនស្រែកព្រមគ្នា (Crowd/Army Ensemble), រក្សាអត្តសញ្ញាណសំឡេងតួ 100% គ្រប់អារម្មណ៍, និយាយចំមាត់មិនជាន់គ្នា និងទប់ស្កាត់ការបកប្រែភ្លេងសុទ្ធ (Pure BGM Filter)",
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.27.zip",
+  "sha256": "9615a68ea89945e439d2bb877d2a9f46b234388f6c778b2855d0e5968fcba140",
+  "release_notes": "AI Somleng Pro v2.6.27 — បត់បែនវីដេអូ & Export ស្វ័យប្រវត្តិគ្រប់ផ្នែក (Adaptive Source & 720p Proxy Fallback): Export, Auto All, Batch Queue, Transcribe, Original Audio, Cut, Blur, Thumbnail និង .aisomleng Bundle នៅតែដំណើរការរលូនទោះឯកសារវីដេអូដើមក្នុង downloads ត្រូវបានលុប ឬផ្លាស់ទី",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-12T17:41:58Z",
-  "signature": "xdZhOSM5Sf5Aqr-oFTREN6II6THRLrfByI8bmM-6te6vqXTD63y9C1HPnlgIxP7sPalCnN5HlYqQdOnWsinzCA"
+  "published_at": "2026-12-14T02:37:04Z",
+  "signature": "u6P8Oi-gas9Bhb-0vKbjCUBjd7z4cHNZdhG5IbgCAqy1TB9eK-VSL3AYFikVX4weRKH2zWXO3avti5QYVb41Dg"
 }
