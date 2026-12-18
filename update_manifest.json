@@ -1,12 +1,12 @@
 {
-  "version": "2.6.27",
+  "version": "2.6.28",
   "min_version": "",
-  "mandatory": true,
-  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.27.zip",
-  "sha256": "9615a68ea89945e439d2bb877d2a9f46b234388f6c778b2855d0e5968fcba140",
-  "release_notes": "AI Somleng Pro v2.6.27 — បត់បែនវីដេអូ & Export ស្វ័យប្រវត្តិគ្រប់ផ្នែក (Adaptive Source & 720p Proxy Fallback): Export, Auto All, Batch Queue, Transcribe, Original Audio, Cut, Blur, Thumbnail និង .aisomleng Bundle នៅតែដំណើរការរលូនទោះឯកសារវីដេអូដើមក្នុង downloads ត្រូវបានលុប ឬផ្លាស់ទី",
+  "mandatory": false,
+  "download_url": "https://raw.githubusercontent.com/Bunli168/updateLInk/main/AI-Somleng-Pro-Update-v2.6.28.zip",
+  "sha256": "5e45f82c5d8d9a1bbc93b12eef66f0bfca55673dcce0a715ab22dd46fdca043b",
+  "release_notes": "v2.6.28: Auto-FLAC Lossless ស្វ័យប្រវត្តិ, បើក App/Projects លឿនជាងមុន, Batch ច្រើនភាគ + ផ្គូផ្គងសំឡេងតួឆ្លងភាគ (CAM++ AI), តម្រឹម Smart Inpaint OCR, Rolling DB Backup ស្វ័យប្រវត្តិ, និងកែសម្រួលកន្លែងបិទរឿង & Download Folder ឱ្យស្អាត 100%។",
   "announcement": "",
   "revoked_machines": [],
-  "published_at": "2026-12-14T02:37:04Z",
-  "signature": "u6P8Oi-gas9Bhb-0vKbjCUBjd7z4cHNZdhG5IbgCAqy1TB9eK-VSL3AYFikVX4weRKH2zWXO3avti5QYVb41Dg"
+  "published_at": "2026-12-18T03:19:25Z",
+  "signature": "GG66beCyvFTzDQte8CNX2GBLB0PRQpm2fJWaJccBF2pYybBNxbRWps1lBAeH4czKa1ZZExGagmzvL_zWZ7p8BA"
 }
